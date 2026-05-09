@@ -31,13 +31,8 @@ Installs popular Linux gaming launchers via Flatpak:
 
 ## 🛠️ Installation & Usage
 
-1. **Clone the repository:**
+1. **install script copy paste terminal:**
    ```bash
    git clone https://github.com/Ali-Yaser-caleXC/Basic-linux-stack-installer.git
    cd Basic-linux-stack-installer
    ./install
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/yourusername/project-name.git](https://github.com/yourusername/project-name.git)
-   cd project-name
